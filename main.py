@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="Home")
+app = FastAPI(description="Working on FastAPI")
 
 
 @app.get("/")
